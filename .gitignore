@@ -1,0 +1,4 @@
+/target/
+/dist/
+*.keystore
+__pycache__/
